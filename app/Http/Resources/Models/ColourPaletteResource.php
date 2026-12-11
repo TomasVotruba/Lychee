@@ -32,7 +32,7 @@ class ColourPaletteResource extends Data
 
 	public static function fromModel(?Palette $p): ?self
 	{
-		if ($p === null) {
+		if (!$p instanceof Palette) {
 			return null;
 		}
 

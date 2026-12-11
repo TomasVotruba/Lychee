@@ -40,7 +40,7 @@ class ThumbResource extends Data
 	 */
 	public static function fromModel(?Thumb $thumb): ?self
 	{
-		if ($thumb === null) {
+		if (!$thumb instanceof Thumb) {
 			return null;
 		}
 
